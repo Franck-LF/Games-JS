@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Jeu de grille</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      font-family: system-ui, sans-serif;
+      background: #1e2a4a;
+      color: white;
+    }
+
+    select {
+      font-size: 26px;
+      padding: 8px 16px;
+      border-radius: 8px;
+    }
+
+    #grille {   
+      gap: 4px;
+      padding: 16px;
+      background: #34436e;
+      border-radius: 4px;
+    }
+
+    #grille div {
+      background: #f4f6ff;
+      border: none !important; /* remplace la bordure noire du JS */
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    #grille div:hover {
+      background: #7aa1e9;
+    }
+  </style>
+</head>
+<body>
+  <h1>Jeu de grille</h1>
+
+  <select id="taille" aria-label="Taille de la grille">
+    <option value="4">4 x 4</option>
+    <option value="5">5 x 5</option>
+    <option value="6">6 x 6</option>
+    <option value="7">7 x 7</option>
+  </select>
+
+  <div id="grille"></div>
+
+  <script src="grid.js"></script>
+</body>
+</html> 
